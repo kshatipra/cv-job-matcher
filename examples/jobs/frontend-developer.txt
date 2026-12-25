@@ -1,0 +1,2 @@
+Frontend Developer. You build web pages with React and TypeScript, care about CSS and accessibility and
+work closely with designers in Figma. You know Git.

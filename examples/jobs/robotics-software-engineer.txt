@@ -1,0 +1,2 @@
+Robotics Software Engineer. You write C++ for mobile robots with ROS 2, test navigation in Gazebo and
+work with LiDAR data. You know Linux, Git and CMake. Experience with SLAM is a plus.

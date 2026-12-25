@@ -1,0 +1,5 @@
+Alex Example, software engineer (invented person)
+I automate tests in Python with pytest and run them in GitLab CI/CD pipelines.
+I analyze measurement data and test logs, find failures and write clear reports.
+University projects: a C++ program with GoogleTest on Linux and a small ROS 2 robot in Gazebo.
+Other tools: Git, SQL, Docker, OpenCV.

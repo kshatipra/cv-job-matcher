@@ -1,0 +1,2 @@
+Test Automation Engineer. You build automated tests in Python with pytest, connect them to our
+CI/CD pipelines and analyze failures in measurement devices. You know Git and Linux. Jenkins is a plus.
